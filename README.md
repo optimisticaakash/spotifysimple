@@ -2,9 +2,6 @@
 
 A responsive clone of the Spotify web player built using only HTML and CSS. This project focuses on replicating the front-end design and user interface of Spotify's desktop and mobile web application.
 
-## 🚀 Live Demo
-
-You can view the live project here: **[Link to Your Live Demo]** 👈 *(Replace this with your deployment link, e.g., from Netlify or Vercel)*
 
 ## 📸 Screenshot
 
